@@ -1,0 +1,12 @@
+{
+  "isMockData": true,
+  "generatedAt": "2026-12-04T05:54:17.622Z",
+  "note": "Generated realistic mock datasets because organiser CSV files were not present in /public/data.",
+  "counts": {
+    "medicines": 500,
+    "interactions": 2000,
+    "patients": 5000,
+    "hidden_labels": 3438,
+    "near_misses": 300
+  }
+}

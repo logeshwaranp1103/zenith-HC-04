@@ -1,0 +1,301 @@
+patient_id,case_title,category,notes,expected_issue_type,expected_severity,expected_medicines
+PT-0001,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0002,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0003,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0004,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0005,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0006,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0007,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0008,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0009,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0010,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0011,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0012,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0013,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0014,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0015,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0016,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0017,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0018,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0019,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0020,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0021,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0022,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0023,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0024,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0025,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0026,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0027,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0028,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0029,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0030,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0031,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0032,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0033,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0034,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0035,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0036,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0037,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0038,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0039,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0040,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0041,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0042,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0043,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0044,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0045,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0046,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0047,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0048,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0049,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0050,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0051,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0052,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0053,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0054,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0055,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0056,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0057,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0058,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0059,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0060,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0061,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0062,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0063,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0064,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0065,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0066,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0067,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0068,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0069,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0070,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0071,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0072,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0073,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0074,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0075,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0076,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0077,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0078,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0079,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0080,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0081,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0082,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0083,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0084,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0085,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0086,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0087,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0088,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0089,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0090,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0091,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0092,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0093,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0094,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0095,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0096,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0097,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0098,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0099,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0100,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0101,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0102,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0103,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0104,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0105,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0106,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0107,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0108,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0109,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0110,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0111,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0112,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0113,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0114,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0115,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0116,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0117,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0118,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0119,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0120,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0121,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0122,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0123,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0124,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0125,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0126,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0127,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0128,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0129,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0130,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0131,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0132,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0133,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0134,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0135,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0136,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0137,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0138,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0139,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0140,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0141,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0142,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0143,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0144,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0145,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0146,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0147,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0148,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0149,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0150,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0151,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0152,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0153,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0154,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0155,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0156,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0157,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0158,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0159,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0160,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0161,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0162,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0163,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0164,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0165,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0166,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0167,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0168,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0169,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0170,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0171,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0172,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0173,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0174,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0175,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0176,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0177,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0178,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0179,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0180,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0181,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0182,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0183,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0184,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0185,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0186,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0187,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0188,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0189,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0190,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0191,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0192,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0193,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0194,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0195,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0196,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0197,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0198,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0199,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0200,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0201,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0202,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0203,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0204,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0205,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0206,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0207,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0208,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0209,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0210,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0211,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0212,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0213,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0214,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0215,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0216,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0217,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0218,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0219,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0220,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0221,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0222,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0223,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0224,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0225,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0226,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0227,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0228,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0229,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0230,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0231,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0232,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0233,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0234,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0235,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0236,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0237,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0238,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0239,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0240,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0241,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0242,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0243,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0244,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0245,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0246,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0247,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0248,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0249,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0250,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0251,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0252,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0253,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0254,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0255,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0256,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0257,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0258,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0259,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0260,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0261,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0262,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0263,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0264,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0265,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0266,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0267,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0268,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0269,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0270,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0271,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0272,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0273,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0274,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0275,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0276,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0277,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0278,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0279,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0280,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0281,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0282,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0283,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0284,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0285,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0286,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0287,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0288,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0289,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0290,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen
+PT-0291,Warfarin + NSAID via brand/typo across prescribers,Interaction,Orthopedics prescribed Brufen while cardiology manages Warfarin.,Drug Interaction,Critical,Ibuprofen;Warfarin
+PT-0292,Methotrexate + Bactrim severe folate toxicity,Interaction,Urgent care prescribed Bactrim without seeing rheumatology Methotrexate.,Drug Interaction,Critical,Methotrexate;Trimethoprim-Sulfamethoxazole
+PT-0293,Metformin in severe renal impairment (eGFR 24),Renal Dose,eGFR dropped below 30 cutoff; Metformin carries lactic acidosis risk.,Renal Dose Concern,Critical,Metformin
+PT-0294,Dual RAAS blockade + hyperkalemia risk,Duplicate Therapy,Hospital discharge added ARB without stopping outpatient ACE inhibitor.,Drug Interaction,Critical,Lisinopril;Losartan
+PT-0295,Teratogenic ACE inhibitor + Statin in pregnancy,Contraindication,Category D ACEi and Category X statin active during pregnancy.,Contraindication,High,Enalapril
+PT-0296,Non-selective beta blocker in asthma,Contraindication,Propranolol can precipitate severe bronchospasm in asthma.,Contraindication,Critical,Propranolol
+PT-0297,Nitrate + PDE5 inhibitor severe hypotension,Interaction,Life-threatening hypotension risk from concurrent nitrate and sildenafil.,Drug Interaction,Critical,Isosorbide Mononitrate;Sildenafil
+PT-0298,Opioid + Benzodiazepine respiratory depression,Interaction,Co-prescribed opioid and benzodiazepine by separate clinics.,Drug Interaction,Critical,Diazepam;Oxycodone
+PT-0299,Simvastatin + Clarithromycin rhabdomyolysis risk,Interaction,Strong CYP3A4 inhibitor dramatically raises simvastatin concentration.,Drug Interaction,Critical,Clarithromycin;Simvastatin
+PT-0300,Duplicate NSAIDs + active peptic ulcer,Multi-Risk,Two overlapping NSAIDs taken simultaneously despite active peptic ulcer.,Duplicate Therapy,High,Diclofenac;Naproxen

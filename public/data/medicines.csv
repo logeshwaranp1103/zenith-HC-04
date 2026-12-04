@@ -1,0 +1,501 @@
+medicine_id,generic_name,drug_class,therapeutic_purpose,common_brands,renal_adjustment_flag,renal_egfr_threshold,pregnancy_category,contraindicated_diagnoses,warning_diagnoses
+MED-0001,Warfarin,Anticoagulant,Thromboembolism prophylaxis,Coumadin;Jantoven,false,,X,Active Bleeding;Severe Thrombocytopenia;Pregnancy,Fall Risk
+MED-0002,Apixaban,Anticoagulant,Thromboembolism prophylaxis,Eliquis,true,25,D,Active Bleeding,Chronic Kidney Disease
+MED-0003,Rivaroxaban,Anticoagulant,Thromboembolism prophylaxis,Xarelto,true,30,D,Active Bleeding;Severe Hepatic Impairment,Chronic Kidney Disease
+MED-0004,Dabigatran,Anticoagulant,Thromboembolism prophylaxis,Pradaxa,true,30,C,Active Bleeding;Mechanical Heart Valve,Chronic Kidney Disease
+MED-0005,Enoxaparin,Anticoagulant,Thromboembolism prophylaxis,Lovenox,true,30,B,Active Bleeding;Heparin-Induced Thrombocytopenia,Chronic Kidney Disease
+MED-0006,Aspirin,Antiplatelet,Cardiovascular prophylaxis,Ecosprin;Bayer Aspirin;Disprin,true,10,D,Active Peptic Ulcer;Bleeding Disorder;Aspirin-Sensitive Asthma,Asthma;Gastritis
+MED-0007,Clopidogrel,Antiplatelet,Cardiovascular prophylaxis,Plavix;Clopilet,false,,B,Active Bleeding;Active Peptic Ulcer,
+MED-0008,Ticagrelor,Antiplatelet,Cardiovascular prophylaxis,Brilinta,false,,C,Active Bleeding;Intracranial Hemorrhage History,Bradycardia
+MED-0009,Prasugrel,Antiplatelet,Cardiovascular prophylaxis,Effient,false,,B,Active Bleeding;Prior Stroke or TIA,
+MED-0010,Ibuprofen,NSAID,Pain and inflammation relief,Brufen;Advil;Motrin,true,30,D,Active Peptic Ulcer;Severe Heart Failure;Chronic Kidney Disease,Hypertension;Asthma
+MED-0011,Naproxen,NSAID,Pain and inflammation relief,Aleve;Naprosyn,true,30,D,Active Peptic Ulcer;Severe Heart Failure;Chronic Kidney Disease,Hypertension
+MED-0012,Diclofenac,NSAID,Pain and inflammation relief,Voltaren;Voveran,true,30,D,Active Peptic Ulcer;Severe Heart Failure;Ischemic Heart Disease,Chronic Kidney Disease;Hypertension
+MED-0013,Ketorolac,NSAID,Acute pain relief,Toradol,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease;Active Bleeding,
+MED-0014,Celecoxib,NSAID,Pain and inflammation relief,Celebrex,true,30,D,Ischemic Heart Disease;Severe Heart Failure,Chronic Kidney Disease
+MED-0015,Meloxicam,NSAID,Pain and inflammation relief,Mobic,true,30,D,Active Peptic Ulcer;Severe Heart Failure,Chronic Kidney Disease
+MED-0016,Paracetamol,Analgesic,Pain and fever relief,Tylenol;Panadol;Crocin;Dolo,false,,B,Severe Hepatic Impairment,Chronic Alcohol Use
+MED-0017,Tramadol,Opioid Analgesic,Moderate to severe pain relief,Ultram;Tramal,true,30,C,Severe Respiratory Depression;Epilepsy,Chronic Kidney Disease
+MED-0018,Morphine,Opioid Analgesic,Severe pain relief,MS Contin;Oramorph,true,,C,Severe Respiratory Depression;Paralytic Ileus,COPD
+MED-0019,Codeine,Opioid Analgesic,Pain and cough relief,Tylenol-3;Codamol,true,30,C,Severe Respiratory Depression,
+MED-0020,Oxycodone,Opioid Analgesic,Severe pain relief,OxyContin;Percocet,true,,B,Severe Respiratory Depression,COPD
+MED-0021,Metformin,Biguanide,Glycemic control in type 2 diabetes,Glucophage;Glycomet,true,30,B,Severe Renal Impairment;Metabolic Acidosis,Chronic Kidney Disease;Heart Failure
+MED-0022,Glimepiride,Sulfonylurea,Glycemic control in type 2 diabetes,Amaryl,true,,C,Type 1 Diabetes;Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0023,Gliclazide,Sulfonylurea,Glycemic control in type 2 diabetes,Diamicron,true,30,C,Type 1 Diabetes;Severe Hepatic Impairment,
+MED-0024,Glipizide,Sulfonylurea,Glycemic control in type 2 diabetes,Glucotrol,false,,C,Diabetic Ketoacidosis,
+MED-0025,Sitagliptin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Januvia,true,45,B,History of Pancreatitis,Chronic Kidney Disease
+MED-0026,Empagliflozin,SGLT2 Inhibitor,Glycemic control and heart failure,Jardiance,true,20,C,Type 1 Diabetes;Diabetic Ketoacidosis,Recurrent UTI
+MED-0027,Dapagliflozin,SGLT2 Inhibitor,Glycemic control and heart failure,Farxiga;Forxiga,true,25,C,Type 1 Diabetes;Diabetic Ketoacidosis,Recurrent UTI
+MED-0028,Insulin Glargine,Basal Insulin,Glycemic control,Lantus;Basaglar,true,,C,Hypoglycemia,
+MED-0029,Pioglitazone,Thiazolidinedione,Glycemic control in type 2 diabetes,Actos,false,,C,Severe Heart Failure;Bladder Cancer,Osteoporosis
+MED-0030,Lisinopril,ACE Inhibitor,Blood pressure and heart failure control,Zestril;Prinivil,true,30,D,History of Angioedema;Bilateral Renal Artery Stenosis;Pregnancy,Hyperkalemia;Chronic Kidney Disease
+MED-0031,Enalapril,ACE Inhibitor,Blood pressure and heart failure control,Vasotec;Envas,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia;Chronic Kidney Disease
+MED-0032,Ramipril,ACE Inhibitor,Blood pressure and heart failure control,Altace;Cardace,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0033,Losartan,ARB,Blood pressure and renal protection,Cozaar;Losacar,false,,D,Pregnancy;Bilateral Renal Artery Stenosis,Hyperkalemia
+MED-0034,Valsartan,ARB,Blood pressure and heart failure control,Diovan,false,,D,Pregnancy,Hyperkalemia
+MED-0035,Telmisartan,ARB,Blood pressure control,Micardis;Telma,false,,D,Pregnancy;Biliary Obstruction,Hyperkalemia
+MED-0036,Amlodipine,Calcium Channel Blocker,Blood pressure and angina control,Norvasc;Amlong,false,,C,Severe Hypotension;Cardiogenic Shock,Heart Failure
+MED-0037,Nifedipine,Calcium Channel Blocker,Blood pressure and angina control,Adalat;Procardia,false,,C,Severe Aortic Stenosis;Cardiogenic Shock,
+MED-0038,Diltiazem,Calcium Channel Blocker,Rate and blood pressure control,Cardizem;Dilzem,false,,C,Second- or Third-Degree AV Block;Sick Sinus Syndrome,Heart Failure;Bradycardia
+MED-0039,Verapamil,Calcium Channel Blocker,Rate and blood pressure control,Calan;Isoptin,false,,C,Severe Heart Failure;Second- or Third-Degree AV Block,Bradycardia
+MED-0040,Metoprolol,Beta Blocker,Blood pressure and rate control,Lopressor;Toprol;Betaloc,false,,C,Severe Bradycardia;Cardiogenic Shock;Second- or Third-Degree AV Block,Asthma;COPD
+MED-0041,Propranolol,Beta Blocker,"Blood pressure, tremor, and migraine prophylaxis",Inderal,false,,C,Asthma;Severe Bradycardia;Cardiogenic Shock,COPD;Diabetes
+MED-0042,Carvedilol,Beta Blocker,Heart failure and blood pressure control,Coreg;Carca,false,,C,Asthma;Decompensated Heart Failure;Severe Bradycardia,COPD
+MED-0043,Atenolol,Beta Blocker,Blood pressure and angina control,Tenormin;Aten,true,35,D,Severe Bradycardia;Cardiogenic Shock,Asthma;Chronic Kidney Disease
+MED-0044,Bisoprolol,Beta Blocker,Heart failure and blood pressure control,Zebeta;Concor,true,20,C,Severe Bradycardia;Cardiogenic Shock,Asthma
+MED-0045,Furosemide,Loop Diuretic,Fluid overload and edema management,Lasix;Frusenex,false,,C,Anuria;Severe Hypokalemia,Gout;Hypotension
+MED-0046,Torsemide,Loop Diuretic,Fluid overload and edema management,Demadex;Dytor,false,,B,Anuria,Gout
+MED-0047,Hydrochlorothiazide,Thiazide Diuretic,Blood pressure and mild edema control,Microzide;Aquazide,true,30,B,Anuria;Sulfonamide Allergy,Gout;Hyponatremia
+MED-0048,Spironolactone,Potassium-Sparing Diuretic,Heart failure and resistant hypertension,Aldactone,true,30,D,Hyperkalemia;Addison Disease;Anuria,Chronic Kidney Disease
+MED-0049,Atorvastatin,Statin,Lipid lowering and cardiovascular risk reduction,Lipitor;Atorva,false,,X,Active Liver Disease;Pregnancy,
+MED-0050,Rosuvastatin,Statin,Lipid lowering and cardiovascular risk reduction,Crestor;Rosuvas,true,30,X,Active Liver Disease;Pregnancy,Chronic Kidney Disease
+MED-0051,Simvastatin,Statin,Lipid lowering and cardiovascular risk reduction,Zocor;Simcard,true,30,X,Active Liver Disease;Pregnancy,
+MED-0052,Digoxin,Cardiac Glycoside,Heart failure and atrial fibrillation rate control,Lanoxin,true,50,C,Ventricular Fibrillation;Hypertrophic Cardiomyopathy,Chronic Kidney Disease;Hypokalemia;Bradycardia
+MED-0053,Amiodarone,Antiarrhythmic,Ventricular and atrial arrhythmia control,Cordarone;Pacerone,false,,D,Severe Sinus Node Dysfunction;Iodine Hypersensitivity;Pregnancy,Thyroid Disease;Pulmonary Fibrosis
+MED-0054,Nitroglycerin,Nitrate,Angina relief,Nitrostat;Nitrolingual,false,,C,Severe Anemia;Increased Intracranial Pressure,Hypotension
+MED-0055,Isosorbide Mononitrate,Nitrate,Angina prophylaxis,Imdur;Monotrate,false,,C,Severe Hypotension,
+MED-0056,Amoxicillin,Penicillin Antibiotic,Bacterial infection treatment,Amoxil;Mox,true,30,B,Penicillin Allergy,
+MED-0057,Amoxicillin-Clavulanate,Penicillin Antibiotic,Broad-spectrum bacterial infection treatment,Augmentin;Moxikind-CV,true,30,B,Penicillin Allergy;Prior Cholestatic Jaundice,
+MED-0058,Azithromycin,Macrolide Antibiotic,Bacterial infection treatment,Zithromax;Azithral,false,,B,QT Prolongation History;Cholestatic Jaundice,Myasthenia Gravis
+MED-0059,Clarithromycin,Macrolide Antibiotic,Bacterial infection treatment,Biaxin;Claribid,true,30,C,QT Prolongation History;Severe Hepatic Impairment,Chronic Kidney Disease
+MED-0060,Ciprofloxacin,Fluoroquinolone,Bacterial infection treatment,Cipro;Ciplox,true,30,C,Myasthenia Gravis;Tendonitis History,Epilepsy;QT Prolongation History
+MED-0061,Levofloxacin,Fluoroquinolone,Bacterial infection treatment,Levaquin;Levomac,true,50,C,Myasthenia Gravis;Tendonitis History,Epilepsy
+MED-0062,Trimethoprim-Sulfamethoxazole,Sulfonamide Antibiotic,Bacterial and PCP infection treatment,Bactrim;Septra;Cotrimoxazole,true,30,D,Severe Renal Impairment;Folate Deficiency Anemia;Pregnancy,Hyperkalemia;G6PD Deficiency
+MED-0063,Fluconazole,Azole Antifungal,Fungal infection treatment,Diflucan;Forcan,true,50,D,QT Prolongation History,Liver Disease
+MED-0064,Metronidazole,Nitroimidazole,Anaerobic and protozoal infection treatment,Flagyl;Metrogyl,false,,B,First Trimester Pregnancy,Severe Hepatic Impairment
+MED-0065,Doxycycline,Tetracycline Antibiotic,Bacterial infection treatment,Vibramycin;Doxy-1,false,,D,Pregnancy;Children Under 8,Esophagitis
+MED-0066,Nitrofurantoin,Urinary Anti-infective,Urinary tract infection treatment,Macrobid;Furadantin,true,30,B,Severe Renal Impairment;G6PD Deficiency,
+MED-0067,Vancomycin,Glycopeptide Antibiotic,Serious gram-positive infection treatment,Vancocin,true,60,C,Hearing Loss Risk,Chronic Kidney Disease
+MED-0068,Omeprazole,Proton Pump Inhibitor,Gastric acid suppression,Prilosec;Omez,false,,C,,Osteoporosis
+MED-0069,Pantoprazole,Proton Pump Inhibitor,Gastric acid suppression,Protonix;Pan-40,false,,B,,
+MED-0070,Esomeprazole,Proton Pump Inhibitor,Gastric acid suppression,Nexium;Nexpro,false,,C,,
+MED-0071,Sertraline,SSRI,Depression and anxiety management,Zoloft;Sertima,false,,C,Concurrent MAOI Use,Bleeding Disorder;Hyponatremia
+MED-0072,Fluoxetine,SSRI,Depression and anxiety management,Prozac;Fludac,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0073,Escitalopram,SSRI,Depression and anxiety management,Lexapro;Nexito,false,,C,QT Prolongation History;Concurrent MAOI Use,Hyponatremia
+MED-0074,Citalopram,SSRI,Depression and anxiety management,Celexa,false,,C,QT Prolongation History,
+MED-0075,Venlafaxine,SNRI,Depression and neuropathic pain management,Effexor;Venlor,true,30,C,Uncontrolled Hypertension,Glaucoma
+MED-0076,Duloxetine,SNRI,Depression and neuropathic pain management,Cymbalta;Duzela,true,30,C,Severe Renal Impairment;Uncontrolled Narrow-Angle Glaucoma,Liver Disease
+MED-0077,Amitriptyline,Tricyclic Antidepressant,Neuropathic pain and depression management,Elavil;Tryptomer,false,,C,Recent Myocardial Infarction;Narrow-Angle Glaucoma,Benign Prostatic Hyperplasia;QT Prolongation History
+MED-0078,Alprazolam,Benzodiazepine,Acute anxiety management,Xanax;Alprax,false,,D,Myasthenia Gravis;Severe Respiratory Depression;Narrow-Angle Glaucoma,Fall Risk
+MED-0079,Lorazepam,Benzodiazepine,Anxiety and seizure management,Ativan;Lopez,false,,D,Myasthenia Gravis;Severe Respiratory Depression,Fall Risk
+MED-0080,Diazepam,Benzodiazepine,"Anxiety, muscle spasm, and seizure management",Valium,false,,D,Myasthenia Gravis;Severe Respiratory Depression;Sleep Apnea,Fall Risk
+MED-0081,Zolpidem,Z-Drug Hypnotic,Short-term insomnia management,Ambien;Zolfresh,false,,C,Severe Hepatic Impairment;Sleep Apnea,Fall Risk
+MED-0082,Lithium,Mood Stabilizer,Bipolar disorder maintenance,Lithobid;Licab,true,45,D,Severe Renal Impairment;Severe Dehydration;Pregnancy,Hyponatremia;Hypothyroidism
+MED-0083,Valproate,Antiepileptic,Seizure and bipolar disorder management,Depakote;Valparin;Sodium Valproate,false,,X,Pregnancy;Severe Hepatic Impairment;Urea Cycle Disorders,
+MED-0084,Carbamazepine,Antiepileptic,Seizure and trigeminal neuralgia management,Tegretol;Zen,false,,D,Bone Marrow Depression;AV Block,Hyponatremia;Pregnancy
+MED-0085,Phenytoin,Antiepileptic,Seizure prophylaxis and control,Dilantin;Eptoin,false,,D,Sinus Bradycardia;AV Block,Pregnancy;Liver Disease
+MED-0086,Gabapentin,Gabapentinoid,Neuropathic pain and seizure adjunct,Neurontin;Gabapin,true,60,C,,COPD;Chronic Kidney Disease
+MED-0087,Pregabalin,Gabapentinoid,Neuropathic pain and fibromyalgia management,Lyrica;Pregaba,true,60,C,,Heart Failure;Chronic Kidney Disease
+MED-0088,Levothyroxine,Thyroid Hormone,Hypothyroidism replacement,Synthroid;Thyronorm;Eltroxin,false,,A,Uncorrected Adrenal Insufficiency;Thyrotoxicosis,Ischemic Heart Disease
+MED-0089,Methotrexate,DMARD,Rheumatoid arthritis and psoriasis management,Trexall;Folitrax,true,30,X,Pregnancy;Severe Hepatic Impairment;Severe Renal Impairment;Immunodeficiency,
+MED-0090,Allopurinol,Xanthine Oxidase Inhibitor,Gout and hyperuricemia prophylaxis,Zyloprim;Zyloric,true,60,C,HLA-B*5801 Positive,Chronic Kidney Disease
+MED-0091,Colchicine,Anti-gout Agent,Acute gout flare treatment,Colcrys;Zycolchin,true,30,C,Severe Renal Impairment;Severe Hepatic Impairment,
+MED-0092,Prednisone,Corticosteroid,Anti-inflammatory and immunosuppression,Deltasone;Wysolone,false,,C,Systemic Fungal Infection,Diabetes;Hypertension;Active Peptic Ulcer;Osteoporosis
+MED-0093,Albuterol,Short-Acting Beta Agonist,Acute bronchospasm relief,Ventolin;Asthalin;Salbutamol,false,,C,,Tachyarrhythmia
+MED-0094,Tiotropium,Long-Acting Anticholinergic,COPD and asthma maintenance,Spiriva;Tiova,true,60,C,Narrow-Angle Glaucoma,Benign Prostatic Hyperplasia
+MED-0095,Montelukast,Leukotriene Modifier,Asthma and allergic rhinitis control,Singulair;Montair,false,,B,,
+MED-0096,Isotretinoin,Retinoid,Severe nodular acne treatment,Accutane;Sotret,false,,X,Pregnancy,Liver Disease;Hyperlipidemia
+MED-0097,Sildenafil,PDE5 Inhibitor,Erectile dysfunction and pulmonary hypertension,Viagra;Revatio,true,30,B,Concurrent Nitrate Therapy;Severe Hypotension,
+MED-0098,Tamsulosin,Alpha-1 Blocker,Benign prostatic hyperplasia symptom relief,Flomax;Urimax,false,,B,Orthostatic Hypotension History,
+MED-0099,Potassium Chloride,Electrolyte Supplement,Hypokalemia prevention and treatment,Klor-Con;Potklor,true,30,C,Hyperkalemia;Severe Renal Impairment,
+MED-0100,Benazepril,ACE Inhibitor,Blood pressure and heart failure control,Benacare;Benazex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0101,Captopril,ACE Inhibitor,Blood pressure and heart failure control,Captcare;Captoex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0102,Fosinopril,ACE Inhibitor,Blood pressure and heart failure control,Fosicare;Fosinex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0103,Perindopril,ACE Inhibitor,Blood pressure and heart failure control,Pericare;Perinex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0104,Quinapril,ACE Inhibitor,Blood pressure and heart failure control,Quincare;Quinaex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0105,Trandolapril,ACE Inhibitor,Blood pressure and heart failure control,Trancare;Trandex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0106,Candesartan,ARB,Blood pressure and renal protection,Candcare;Candeex,false,,D,Pregnancy,Hyperkalemia
+MED-0107,Irbesartan,ARB,Blood pressure and renal protection,Irbecare;Irbesex,false,,D,Pregnancy,Hyperkalemia
+MED-0108,Olmesartan,ARB,Blood pressure and renal protection,Olmecare;Olmesex,false,,D,Pregnancy,Hyperkalemia
+MED-0109,Azilsartan,ARB,Blood pressure and renal protection,Azilcare;Azilsex,false,,D,Pregnancy,Hyperkalemia
+MED-0110,Eprosartan,ARB,Blood pressure and renal protection,Eprocare;Eprosex,false,,D,Pregnancy,Hyperkalemia
+MED-0111,Nebivolol,Beta Blocker,Blood pressure and rate control,Nebicare;Nebivex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0112,Labetalol,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Labecare;Labetex,true,45,B,History of Pancreatitis,
+MED-0113,Nadolol,Beta Blocker,Blood pressure and rate control,Nadocare;Nadolex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0114,Sotalol,Benzodiazepine,Anxiety and sleep management,Sotacare;Sotalex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0115,Pindolol,Beta Blocker,Blood pressure and rate control,Pindcare;Pindoex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0116,Esmolol,Beta Blocker,Blood pressure and rate control,Esmocare;Esmolex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0117,Felodipine,Calcium Channel Blocker,Blood pressure and angina control,Felocare;Felodex,false,,C,Severe Hypotension,
+MED-0118,Nicardipine,Calcium Channel Blocker,Blood pressure and angina control,Nicacare;Nicarex,false,,C,Severe Hypotension,
+MED-0119,Isradipine,Calcium Channel Blocker,Blood pressure and angina control,Isracare;Isradex,false,,C,Severe Hypotension,
+MED-0120,Lercanidipine,Calcium Channel Blocker,Blood pressure and angina control,Lerccare;Lercaex,false,,C,Severe Hypotension,
+MED-0121,Cilnidipine,Calcium Channel Blocker,Blood pressure and angina control,Cilncare;Cilniex,false,,C,Severe Hypotension,
+MED-0122,Pravastatin,Statin,Lipid lowering and cardiovascular risk reduction,Pravcare;Pravaex,true,30,X,Active Liver Disease;Pregnancy,
+MED-0123,Fluvastatin,Statin,Lipid lowering and cardiovascular risk reduction,Fluvcare;Fluvaex,true,30,X,Active Liver Disease;Pregnancy,
+MED-0124,Lovastatin,Statin,Lipid lowering and cardiovascular risk reduction,Lovacare;Lovasex,true,30,X,Active Liver Disease;Pregnancy,
+MED-0125,Pitavastatin,Statin,Lipid lowering and cardiovascular risk reduction,Pitacare;Pitavex,true,30,X,Active Liver Disease;Pregnancy,
+MED-0126,Indomethacin,Proton Pump Inhibitor,Gastric acid suppression,Indocare;Indomex,false,,B,,Osteoporosis
+MED-0127,Piroxicam,SSRI,Depression and anxiety management,Pirocare;Piroxex,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0128,Etodolac,Fluoroquinolone,Bacterial infection treatment,Etodcare;Etodoex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0129,Ketoprofen,Cephalosporin Antibiotic,Bacterial infection treatment,Ketocare;Ketopex,true,30,B,Cephalosporin Allergy,
+MED-0130,Aceclofenac,Macrolide Antibiotic,Bacterial infection treatment,Aceccare;Aceclex,true,,B,QT Prolongation History,
+MED-0131,Dexketoprofen,Sulfonylurea,Glycemic control in type 2 diabetes,Dexkcare;Dexkeex,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0132,Sulindac,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Sulicare;Sulinex,true,45,B,History of Pancreatitis,
+MED-0133,Nabumetone,SGLT2 Inhibitor,Glycemic control and heart failure,Nabucare;Nabumex,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0134,Lornoxicam,Benzodiazepine,Anxiety and sleep management,Lorncare;Lornoex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0135,Lansoprazole,Proton Pump Inhibitor,Gastric acid suppression,Lanscare;Lansoex,false,,B,,Osteoporosis
+MED-0136,Rabeprazole,Proton Pump Inhibitor,Gastric acid suppression,Rabecare;Rabepex,false,,B,,Osteoporosis
+MED-0137,Dexlansoprazole,Proton Pump Inhibitor,Gastric acid suppression,Dexlcare;Dexlaex,false,,B,,Osteoporosis
+MED-0138,Paroxetine,Antiepileptic,Seizure prophylaxis and control,Parocare;Paroxex,true,,D,Pregnancy,
+MED-0139,Fluvoxamine,Antiviral,Viral infection treatment,Fluvcare;Fluvoex,true,50,B,,Chronic Kidney Disease
+MED-0140,Vortioxetine,ACE Inhibitor,Blood pressure and heart failure control,Vortcare;Vortiex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0141,Vilazodone,ARB,Blood pressure and renal protection,Vilacare;Vilazex,false,,D,Pregnancy,Hyperkalemia
+MED-0142,Moxifloxacin,Fluoroquinolone,Bacterial infection treatment,Moxicare;Moxifex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0143,Ofloxacin,Fluoroquinolone,Bacterial infection treatment,Oflocare;Ofloxex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0144,Norfloxacin,Fluoroquinolone,Bacterial infection treatment,Norfcare;Norflex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0145,Gemifloxacin,Fluoroquinolone,Bacterial infection treatment,Gemicare;Gemifex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0146,Delafloxacin,Fluoroquinolone,Bacterial infection treatment,Delacare;Delafex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0147,Cefalexin,Cephalosporin Antibiotic,Bacterial infection treatment,Cefacare;Cefalex,true,30,B,Cephalosporin Allergy,
+MED-0148,Cefuroxime,Cephalosporin Antibiotic,Bacterial infection treatment,Cefucare;Cefurex,true,30,B,Cephalosporin Allergy,
+MED-0149,Ceftriaxone,Cephalosporin Antibiotic,Bacterial infection treatment,Ceftcare;Ceftrex,true,30,B,Cephalosporin Allergy,
+MED-0150,Cefixime,Cephalosporin Antibiotic,Bacterial infection treatment,Ceficare;Cefixex,true,30,B,Cephalosporin Allergy,
+MED-0151,Cefpodoxime,Cephalosporin Antibiotic,Bacterial infection treatment,Cefpcare;Cefpoex,true,30,B,Cephalosporin Allergy,
+MED-0152,Cefdinir,Cephalosporin Antibiotic,Bacterial infection treatment,Cefdcare;Cefdiex,true,30,B,Cephalosporin Allergy,
+MED-0153,Cefepime,Cephalosporin Antibiotic,Bacterial infection treatment,Cefecare;Cefepex,true,30,B,Cephalosporin Allergy,
+MED-0154,Cefazolin,Cephalosporin Antibiotic,Bacterial infection treatment,Cefacare;Cefazex,true,30,B,Cephalosporin Allergy,
+MED-0155,Cefotaxime,Cephalosporin Antibiotic,Bacterial infection treatment,Cefocare;Cefotex,true,30,B,Cephalosporin Allergy,
+MED-0156,Ceftazidime,Cephalosporin Antibiotic,Bacterial infection treatment,Ceftcare;Ceftaex,true,30,B,Cephalosporin Allergy,
+MED-0157,Erythromycin,Macrolide Antibiotic,Bacterial infection treatment,Erytcare;Erythex,true,,B,QT Prolongation History,
+MED-0158,Roxithromycin,Macrolide Antibiotic,Bacterial infection treatment,Roxicare;Roxitex,true,,B,QT Prolongation History,
+MED-0159,Fidaxomicin,Antiviral,Viral infection treatment,Fidacare;Fidaxex,true,50,B,,Chronic Kidney Disease
+MED-0160,Glibenclamide,ACE Inhibitor,Blood pressure and heart failure control,Glibcare;Glibeex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0161,Glyburide,ARB,Blood pressure and renal protection,Glybcare;Glybuex,false,,D,Pregnancy,Hyperkalemia
+MED-0162,Tolbutamide,Beta Blocker,Blood pressure and rate control,Tolbcare;Tolbuex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0163,Linagliptin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Linacare;Linagex,true,45,B,History of Pancreatitis,
+MED-0164,Saxagliptin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Saxacare;Saxagex,true,45,B,History of Pancreatitis,
+MED-0165,Vildagliptin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Vildcare;Vildaex,true,45,B,History of Pancreatitis,
+MED-0166,Alogliptin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Alogcare;Aloglex,true,45,B,History of Pancreatitis,
+MED-0167,Teneligliptin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Tenecare;Tenelex,true,45,B,History of Pancreatitis,
+MED-0168,Canagliflozin,SGLT2 Inhibitor,Glycemic control and heart failure,Canacare;Canagex,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0169,Ertugliflozin,SGLT2 Inhibitor,Glycemic control and heart failure,Ertucare;Ertugex,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0170,Clonazepam,Benzodiazepine,Anxiety and sleep management,Cloncare;Clonaex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0171,Temazepam,Benzodiazepine,Anxiety and sleep management,Temacare;Temazex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0172,Oxazepam,Benzodiazepine,Anxiety and sleep management,Oxazcare;Oxazeex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0173,Midazolam,Benzodiazepine,Anxiety and sleep management,Midacare;Midazex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0174,Chlordiazepoxide,Benzodiazepine,Anxiety and sleep management,Chlocare;Chlorex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0175,Triazolam,Benzodiazepine,Anxiety and sleep management,Triacare;Triazex,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0176,Risperidone,Antihistamine,Allergic symptom relief,Rispcare;Rispeex,true,30,B,,Glaucoma
+MED-0177,Olanzapine,Corticosteroid,Anti-inflammatory and immunosuppression,Olancare;Olanzex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0178,Quetiapine,Antiepileptic,Seizure prophylaxis and control,Quetcare;Quetiex,true,,D,Pregnancy,
+MED-0179,Aripiprazole,Proton Pump Inhibitor,Gastric acid suppression,Aripcare;Aripiex,false,,B,,Osteoporosis
+MED-0180,Haloperidol,ACE Inhibitor,Blood pressure and heart failure control,Halocare;Halopex,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0181,Clozapine,ARB,Blood pressure and renal protection,Clozcare;Clozaex,false,,D,Pregnancy,Hyperkalemia
+MED-0182,Ziprasidone,Beta Blocker,Blood pressure and rate control,Ziprcare;Zipraex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0183,Paliperidone,Calcium Channel Blocker,Blood pressure and angina control,Palicare;Palipex,false,,C,Severe Hypotension,
+MED-0184,Lurasidone,Statin,Lipid lowering and cardiovascular risk reduction,Luracare;Lurasex,true,30,X,Active Liver Disease;Pregnancy,
+MED-0185,Cetirizine,NSAID,Pain and inflammation relief,Ceticare;Cetirex,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0186,Levocetirizine,Proton Pump Inhibitor,Gastric acid suppression,Levocare;Levocex,false,,B,,Osteoporosis
+MED-0187,Loratadine,SSRI,Depression and anxiety management,Loracare;Loratex,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0188,Desloratadine,Fluoroquinolone,Bacterial infection treatment,Deslcare;Desloex,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0189,Fexofenadine,Cephalosporin Antibiotic,Bacterial infection treatment,Fexocare;Fexofex,true,30,B,Cephalosporin Allergy,
+MED-0190,Diphenhydramine,Macrolide Antibiotic,Bacterial infection treatment,Diphcare;Dipheex,true,,B,QT Prolongation History,
+MED-0191,Hydroxyzine,Sulfonylurea,Glycemic control in type 2 diabetes,Hydrcare;Hydroex,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0192,Chlorpheniramine,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Chlocare;Chlorex,true,45,B,History of Pancreatitis,
+MED-0193,Prednisolone,Corticosteroid,Anti-inflammatory and immunosuppression,Predcare;Prednex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0194,Methylprednisolone,Corticosteroid,Anti-inflammatory and immunosuppression,Methcare;Methyex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0195,Dexamethasone,Corticosteroid,Anti-inflammatory and immunosuppression,Dexacare;Dexamex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0196,Hydrocortisone,Corticosteroid,Anti-inflammatory and immunosuppression,Hydrcare;Hydroex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0197,Budesonide,Corticosteroid,Anti-inflammatory and immunosuppression,Budecare;Budesex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0198,Fluticasone,Corticosteroid,Anti-inflammatory and immunosuppression,Flutcare;Flutiex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0199,Betamethasone,Corticosteroid,Anti-inflammatory and immunosuppression,Betacare;Betamex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0200,Triamcinolone,Corticosteroid,Anti-inflammatory and immunosuppression,Triacare;Triamex,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0201,Levetiracetam,ARB,Blood pressure and renal protection,Levecare;Levetex,false,,D,Pregnancy,Hyperkalemia
+MED-0202,Lamotrigine,Beta Blocker,Blood pressure and rate control,Lamocare;Lamotex,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0203,Topiramate,Calcium Channel Blocker,Blood pressure and angina control,Topicare;Topirex,false,,C,Severe Hypotension,
+MED-0204,Oxcarbazepine,Statin,Lipid lowering and cardiovascular risk reduction,Oxcacare;Oxcarex,true,30,X,Active Liver Disease;Pregnancy,
+MED-0205,Lacosamide,NSAID,Pain and inflammation relief,Lacocare;Lacosex,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0206,Zonisamide,Proton Pump Inhibitor,Gastric acid suppression,Zonicare;Zonisex,false,,B,,Osteoporosis
+MED-0207,Phenobarbital,SSRI,Depression and anxiety management,Phencare;Phenoex,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0208,Acyclovir,Antiviral,Viral infection treatment,Acyccare;Acyclex,true,50,B,,Chronic Kidney Disease
+MED-0209,Valacyclovir,Antiviral,Viral infection treatment,Valacare;Valacex,true,50,B,,Chronic Kidney Disease
+MED-0210,Oseltamivir,Antiviral,Viral infection treatment,Oselcare;Oseltex,true,50,B,,Chronic Kidney Disease
+MED-0211,Entecavir,Antiviral,Viral infection treatment,Entecare;Entecex,true,50,B,,Chronic Kidney Disease
+MED-0212,Tenofovir,Antiviral,Viral infection treatment,Tenocare;Tenofex,true,50,B,,Chronic Kidney Disease
+MED-0213,Famciclovir,Antiviral,Viral infection treatment,Famccare;Famciex,true,50,B,,Chronic Kidney Disease
+MED-0214,Albapril,ACE Inhibitor,Blood pressure and heart failure control,Albamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0215,Berasartan,ARB,Blood pressure and renal protection,Beramed,false,,D,Pregnancy,Hyperkalemia
+MED-0216,Coraolol,Beta Blocker,Blood pressure and rate control,Coramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0217,Duradipine,Calcium Channel Blocker,Blood pressure and angina control,Duramed,false,,C,Severe Hypotension,
+MED-0218,Elvastatin,Statin,Lipid lowering and cardiovascular risk reduction,Elvamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0219,Fenacoxib,NSAID,Pain and inflammation relief,Fenamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0220,Galaprazole,Proton Pump Inhibitor,Gastric acid suppression,Galamed,false,,B,,Osteoporosis
+MED-0221,Hemaetine,SSRI,Depression and anxiety management,Hemamed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0222,Ivafloxacin,Fluoroquinolone,Bacterial infection treatment,Ivamed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0223,Jovacefa,Cephalosporin Antibiotic,Bacterial infection treatment,Jovamed,true,30,B,Cephalosporin Allergy,
+MED-0224,Kelamycin,Macrolide Antibiotic,Bacterial infection treatment,Kelamed,true,,B,QT Prolongation History,
+MED-0225,Lumagliptin,Sulfonylurea,Glycemic control in type 2 diabetes,Lumamed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0226,Miragliflozin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Miramed,true,45,B,History of Pancreatitis,
+MED-0227,Novazepam,SGLT2 Inhibitor,Glycemic control and heart failure,Novamed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0228,Orlapine,Benzodiazepine,Anxiety and sleep management,Orlamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0229,Pavatadine,Antipsychotic,Psychotic and mood disorder management,Pavamed,false,,C,QT Prolongation History,Diabetes
+MED-0230,Quinsone,Antihistamine,Allergic symptom relief,Quinmed,true,30,B,,Glaucoma
+MED-0231,Rivatam,Corticosteroid,Anti-inflammatory and immunosuppression,Rivamed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0232,Solavir,Antiepileptic,Seizure prophylaxis and control,Solamed,true,,D,Pregnancy,
+MED-0233,Talapril,Antiviral,Viral infection treatment,Talamed,true,50,B,,Chronic Kidney Disease
+MED-0234,Urvapril,ACE Inhibitor,Blood pressure and heart failure control,Urvamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0235,Velasartan,ARB,Blood pressure and renal protection,Velamed,false,,D,Pregnancy,Hyperkalemia
+MED-0236,Weraolol,Beta Blocker,Blood pressure and rate control,Weramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0237,Xenadipine,Calcium Channel Blocker,Blood pressure and angina control,Xenamed,false,,C,Severe Hypotension,
+MED-0238,Yarastatin,Statin,Lipid lowering and cardiovascular risk reduction,Yaramed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0239,Zoracoxib,NSAID,Pain and inflammation relief,Zoramed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0240,Brioprazole,Proton Pump Inhibitor,Gastric acid suppression,Briomed,false,,B,,Osteoporosis
+MED-0241,Cetaetine,SSRI,Depression and anxiety management,Cetamed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0242,Dexofloxacin,Fluoroquinolone,Bacterial infection treatment,Dexomed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0243,Epicefa,Cephalosporin Antibiotic,Bacterial infection treatment,Epimed,true,30,B,Cephalosporin Allergy,
+MED-0244,Fluomycin,Macrolide Antibiotic,Bacterial infection treatment,Fluomed,true,,B,QT Prolongation History,
+MED-0245,Genogliptin,Sulfonylurea,Glycemic control in type 2 diabetes,Genomed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0246,Hylogliflozin,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Hylomed,true,45,B,History of Pancreatitis,
+MED-0247,Isozepam,SGLT2 Inhibitor,Glycemic control and heart failure,Isomed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0248,Ketopine,Benzodiazepine,Anxiety and sleep management,Ketomed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0249,Levotadine,Antipsychotic,Psychotic and mood disorder management,Levomed,false,,C,QT Prolongation History,Diabetes
+MED-0250,Monosone,Antihistamine,Allergic symptom relief,Monomed,true,30,B,,Glaucoma
+MED-0251,Noratam,Corticosteroid,Anti-inflammatory and immunosuppression,Noramed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0252,Oxyvir,Antiepileptic,Seizure prophylaxis and control,Oxymed,true,,D,Pregnancy,
+MED-0253,Pentopril,Antiviral,Viral infection treatment,Pentomed,true,50,B,,Chronic Kidney Disease
+MED-0254,Ramopril,ACE Inhibitor,Blood pressure and heart failure control,Ramomed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0255,Spirosartan,ARB,Blood pressure and renal protection,Spiromed,false,,D,Pregnancy,Hyperkalemia
+MED-0256,Triolol,Beta Blocker,Blood pressure and rate control,Trimed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0257,Valdipine,Calcium Channel Blocker,Blood pressure and angina control,Valmed,false,,C,Severe Hypotension,
+MED-0258,Zenostatin,Statin,Lipid lowering and cardiovascular risk reduction,Zenomed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0259,Albacoxib-2,NSAID,Pain and inflammation relief,Albamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0260,Beraprazole-2,Proton Pump Inhibitor,Gastric acid suppression,Beramed,false,,B,,Osteoporosis
+MED-0261,Coraetine-2,SSRI,Depression and anxiety management,Coramed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0262,Durafloxacin-2,Fluoroquinolone,Bacterial infection treatment,Duramed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0263,Elvacefa-2,Cephalosporin Antibiotic,Bacterial infection treatment,Elvamed,true,30,B,Cephalosporin Allergy,
+MED-0264,Fenamycin-2,Macrolide Antibiotic,Bacterial infection treatment,Fenamed,true,,B,QT Prolongation History,
+MED-0265,Galagliptin-2,Sulfonylurea,Glycemic control in type 2 diabetes,Galamed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0266,Hemagliflozin-2,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Hemamed,true,45,B,History of Pancreatitis,
+MED-0267,Ivazepam-2,SGLT2 Inhibitor,Glycemic control and heart failure,Ivamed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0268,Jovapine-2,Benzodiazepine,Anxiety and sleep management,Jovamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0269,Kelatadine-2,Antipsychotic,Psychotic and mood disorder management,Kelamed,false,,C,QT Prolongation History,Diabetes
+MED-0270,Lumasone-2,Antihistamine,Allergic symptom relief,Lumamed,true,30,B,,Glaucoma
+MED-0271,Miratam-2,Corticosteroid,Anti-inflammatory and immunosuppression,Miramed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0272,Novavir-2,Antiepileptic,Seizure prophylaxis and control,Novamed,true,,D,Pregnancy,
+MED-0273,Orlapril-2,Antiviral,Viral infection treatment,Orlamed,true,50,B,,Chronic Kidney Disease
+MED-0274,Pavapril-2,ACE Inhibitor,Blood pressure and heart failure control,Pavamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0275,Quinsartan-2,ARB,Blood pressure and renal protection,Quinmed,false,,D,Pregnancy,Hyperkalemia
+MED-0276,Rivaolol-2,Beta Blocker,Blood pressure and rate control,Rivamed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0277,Soladipine-2,Calcium Channel Blocker,Blood pressure and angina control,Solamed,false,,C,Severe Hypotension,
+MED-0278,Talastatin-2,Statin,Lipid lowering and cardiovascular risk reduction,Talamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0279,Urvacoxib-2,NSAID,Pain and inflammation relief,Urvamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0280,Velaprazole-2,Proton Pump Inhibitor,Gastric acid suppression,Velamed,false,,B,,Osteoporosis
+MED-0281,Weraetine-2,SSRI,Depression and anxiety management,Weramed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0282,Xenafloxacin-2,Fluoroquinolone,Bacterial infection treatment,Xenamed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0283,Yaracefa-2,Cephalosporin Antibiotic,Bacterial infection treatment,Yaramed,true,30,B,Cephalosporin Allergy,
+MED-0284,Zoramycin-2,Macrolide Antibiotic,Bacterial infection treatment,Zoramed,true,,B,QT Prolongation History,
+MED-0285,Briogliptin-2,Sulfonylurea,Glycemic control in type 2 diabetes,Briomed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0286,Cetagliflozin-2,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Cetamed,true,45,B,History of Pancreatitis,
+MED-0287,Dexozepam-2,SGLT2 Inhibitor,Glycemic control and heart failure,Dexomed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0288,Epipine-2,Benzodiazepine,Anxiety and sleep management,Epimed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0289,Fluotadine-2,Antipsychotic,Psychotic and mood disorder management,Fluomed,false,,C,QT Prolongation History,Diabetes
+MED-0290,Genosone-2,Antihistamine,Allergic symptom relief,Genomed,true,30,B,,Glaucoma
+MED-0291,Hylotam-2,Corticosteroid,Anti-inflammatory and immunosuppression,Hylomed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0292,Isovir-2,Antiepileptic,Seizure prophylaxis and control,Isomed,true,,D,Pregnancy,
+MED-0293,Ketopril-2,Antiviral,Viral infection treatment,Ketomed,true,50,B,,Chronic Kidney Disease
+MED-0294,Levopril-2,ACE Inhibitor,Blood pressure and heart failure control,Levomed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0295,Monosartan-2,ARB,Blood pressure and renal protection,Monomed,false,,D,Pregnancy,Hyperkalemia
+MED-0296,Noraolol-2,Beta Blocker,Blood pressure and rate control,Noramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0297,Oxydipine-2,Calcium Channel Blocker,Blood pressure and angina control,Oxymed,false,,C,Severe Hypotension,
+MED-0298,Pentostatin-2,Statin,Lipid lowering and cardiovascular risk reduction,Pentomed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0299,Ramocoxib-2,NSAID,Pain and inflammation relief,Ramomed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0300,Spiroprazole-2,Proton Pump Inhibitor,Gastric acid suppression,Spiromed,false,,B,,Osteoporosis
+MED-0301,Trietine-2,SSRI,Depression and anxiety management,Trimed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0302,Valfloxacin-2,Fluoroquinolone,Bacterial infection treatment,Valmed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0303,Zenocefa-2,Cephalosporin Antibiotic,Bacterial infection treatment,Zenomed,true,30,B,Cephalosporin Allergy,
+MED-0304,Albamycin-3,Macrolide Antibiotic,Bacterial infection treatment,Albamed,true,,B,QT Prolongation History,
+MED-0305,Beragliptin-3,Sulfonylurea,Glycemic control in type 2 diabetes,Beramed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0306,Coragliflozin-3,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Coramed,true,45,B,History of Pancreatitis,
+MED-0307,Durazepam-3,SGLT2 Inhibitor,Glycemic control and heart failure,Duramed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0308,Elvapine-3,Benzodiazepine,Anxiety and sleep management,Elvamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0309,Fenatadine-3,Antipsychotic,Psychotic and mood disorder management,Fenamed,false,,C,QT Prolongation History,Diabetes
+MED-0310,Galasone-3,Antihistamine,Allergic symptom relief,Galamed,true,30,B,,Glaucoma
+MED-0311,Hematam-3,Corticosteroid,Anti-inflammatory and immunosuppression,Hemamed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0312,Ivavir-3,Antiepileptic,Seizure prophylaxis and control,Ivamed,true,,D,Pregnancy,
+MED-0313,Jovapril-3,Antiviral,Viral infection treatment,Jovamed,true,50,B,,Chronic Kidney Disease
+MED-0314,Kelapril-3,ACE Inhibitor,Blood pressure and heart failure control,Kelamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0315,Lumasartan-3,ARB,Blood pressure and renal protection,Lumamed,false,,D,Pregnancy,Hyperkalemia
+MED-0316,Miraolol-3,Beta Blocker,Blood pressure and rate control,Miramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0317,Novadipine-3,Calcium Channel Blocker,Blood pressure and angina control,Novamed,false,,C,Severe Hypotension,
+MED-0318,Orlastatin-3,Statin,Lipid lowering and cardiovascular risk reduction,Orlamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0319,Pavacoxib-3,NSAID,Pain and inflammation relief,Pavamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0320,Quinprazole-3,Proton Pump Inhibitor,Gastric acid suppression,Quinmed,false,,B,,Osteoporosis
+MED-0321,Rivaetine-3,SSRI,Depression and anxiety management,Rivamed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0322,Solafloxacin-3,Fluoroquinolone,Bacterial infection treatment,Solamed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0323,Talacefa-3,Cephalosporin Antibiotic,Bacterial infection treatment,Talamed,true,30,B,Cephalosporin Allergy,
+MED-0324,Urvamycin-3,Macrolide Antibiotic,Bacterial infection treatment,Urvamed,true,,B,QT Prolongation History,
+MED-0325,Velagliptin-3,Sulfonylurea,Glycemic control in type 2 diabetes,Velamed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0326,Weragliflozin-3,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Weramed,true,45,B,History of Pancreatitis,
+MED-0327,Xenazepam-3,SGLT2 Inhibitor,Glycemic control and heart failure,Xenamed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0328,Yarapine-3,Benzodiazepine,Anxiety and sleep management,Yaramed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0329,Zoratadine-3,Antipsychotic,Psychotic and mood disorder management,Zoramed,false,,C,QT Prolongation History,Diabetes
+MED-0330,Briosone-3,Antihistamine,Allergic symptom relief,Briomed,true,30,B,,Glaucoma
+MED-0331,Cetatam-3,Corticosteroid,Anti-inflammatory and immunosuppression,Cetamed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0332,Dexovir-3,Antiepileptic,Seizure prophylaxis and control,Dexomed,true,,D,Pregnancy,
+MED-0333,Epipril-3,Antiviral,Viral infection treatment,Epimed,true,50,B,,Chronic Kidney Disease
+MED-0334,Fluopril-3,ACE Inhibitor,Blood pressure and heart failure control,Fluomed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0335,Genosartan-3,ARB,Blood pressure and renal protection,Genomed,false,,D,Pregnancy,Hyperkalemia
+MED-0336,Hyloolol-3,Beta Blocker,Blood pressure and rate control,Hylomed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0337,Isodipine-3,Calcium Channel Blocker,Blood pressure and angina control,Isomed,false,,C,Severe Hypotension,
+MED-0338,Ketostatin-3,Statin,Lipid lowering and cardiovascular risk reduction,Ketomed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0339,Levocoxib-3,NSAID,Pain and inflammation relief,Levomed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0340,Monoprazole-3,Proton Pump Inhibitor,Gastric acid suppression,Monomed,false,,B,,Osteoporosis
+MED-0341,Noraetine-3,SSRI,Depression and anxiety management,Noramed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0342,Oxyfloxacin-3,Fluoroquinolone,Bacterial infection treatment,Oxymed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0343,Pentocefa-3,Cephalosporin Antibiotic,Bacterial infection treatment,Pentomed,true,30,B,Cephalosporin Allergy,
+MED-0344,Ramomycin-3,Macrolide Antibiotic,Bacterial infection treatment,Ramomed,true,,B,QT Prolongation History,
+MED-0345,Spirogliptin-3,Sulfonylurea,Glycemic control in type 2 diabetes,Spiromed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0346,Trigliflozin-3,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Trimed,true,45,B,History of Pancreatitis,
+MED-0347,Valzepam-3,SGLT2 Inhibitor,Glycemic control and heart failure,Valmed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0348,Zenopine-3,Benzodiazepine,Anxiety and sleep management,Zenomed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0349,Albatadine-4,Antipsychotic,Psychotic and mood disorder management,Albamed,false,,C,QT Prolongation History,Diabetes
+MED-0350,Berasone-4,Antihistamine,Allergic symptom relief,Beramed,true,30,B,,Glaucoma
+MED-0351,Coratam-4,Corticosteroid,Anti-inflammatory and immunosuppression,Coramed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0352,Duravir-4,Antiepileptic,Seizure prophylaxis and control,Duramed,true,,D,Pregnancy,
+MED-0353,Elvapril-4,Antiviral,Viral infection treatment,Elvamed,true,50,B,,Chronic Kidney Disease
+MED-0354,Fenapril-4,ACE Inhibitor,Blood pressure and heart failure control,Fenamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0355,Galasartan-4,ARB,Blood pressure and renal protection,Galamed,false,,D,Pregnancy,Hyperkalemia
+MED-0356,Hemaolol-4,Beta Blocker,Blood pressure and rate control,Hemamed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0357,Ivadipine-4,Calcium Channel Blocker,Blood pressure and angina control,Ivamed,false,,C,Severe Hypotension,
+MED-0358,Jovastatin-4,Statin,Lipid lowering and cardiovascular risk reduction,Jovamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0359,Kelacoxib-4,NSAID,Pain and inflammation relief,Kelamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0360,Lumaprazole-4,Proton Pump Inhibitor,Gastric acid suppression,Lumamed,false,,B,,Osteoporosis
+MED-0361,Miraetine-4,SSRI,Depression and anxiety management,Miramed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0362,Novafloxacin-4,Fluoroquinolone,Bacterial infection treatment,Novamed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0363,Orlacefa-4,Cephalosporin Antibiotic,Bacterial infection treatment,Orlamed,true,30,B,Cephalosporin Allergy,
+MED-0364,Pavamycin-4,Macrolide Antibiotic,Bacterial infection treatment,Pavamed,true,,B,QT Prolongation History,
+MED-0365,Quingliptin-4,Sulfonylurea,Glycemic control in type 2 diabetes,Quinmed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0366,Rivagliflozin-4,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Rivamed,true,45,B,History of Pancreatitis,
+MED-0367,Solazepam-4,SGLT2 Inhibitor,Glycemic control and heart failure,Solamed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0368,Talapine-4,Benzodiazepine,Anxiety and sleep management,Talamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0369,Urvatadine-4,Antipsychotic,Psychotic and mood disorder management,Urvamed,false,,C,QT Prolongation History,Diabetes
+MED-0370,Velasone-4,Antihistamine,Allergic symptom relief,Velamed,true,30,B,,Glaucoma
+MED-0371,Weratam-4,Corticosteroid,Anti-inflammatory and immunosuppression,Weramed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0372,Xenavir-4,Antiepileptic,Seizure prophylaxis and control,Xenamed,true,,D,Pregnancy,
+MED-0373,Yarapril-4,Antiviral,Viral infection treatment,Yaramed,true,50,B,,Chronic Kidney Disease
+MED-0374,Zorapril-4,ACE Inhibitor,Blood pressure and heart failure control,Zoramed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0375,Briosartan-4,ARB,Blood pressure and renal protection,Briomed,false,,D,Pregnancy,Hyperkalemia
+MED-0376,Cetaolol-4,Beta Blocker,Blood pressure and rate control,Cetamed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0377,Dexodipine-4,Calcium Channel Blocker,Blood pressure and angina control,Dexomed,false,,C,Severe Hypotension,
+MED-0378,Epistatin-4,Statin,Lipid lowering and cardiovascular risk reduction,Epimed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0379,Fluocoxib-4,NSAID,Pain and inflammation relief,Fluomed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0380,Genoprazole-4,Proton Pump Inhibitor,Gastric acid suppression,Genomed,false,,B,,Osteoporosis
+MED-0381,Hyloetine-4,SSRI,Depression and anxiety management,Hylomed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0382,Isofloxacin-4,Fluoroquinolone,Bacterial infection treatment,Isomed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0383,Ketocefa-4,Cephalosporin Antibiotic,Bacterial infection treatment,Ketomed,true,30,B,Cephalosporin Allergy,
+MED-0384,Levomycin-4,Macrolide Antibiotic,Bacterial infection treatment,Levomed,true,,B,QT Prolongation History,
+MED-0385,Monogliptin-4,Sulfonylurea,Glycemic control in type 2 diabetes,Monomed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0386,Noragliflozin-4,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Noramed,true,45,B,History of Pancreatitis,
+MED-0387,Oxyzepam-4,SGLT2 Inhibitor,Glycemic control and heart failure,Oxymed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0388,Pentopine-4,Benzodiazepine,Anxiety and sleep management,Pentomed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0389,Ramotadine-4,Antipsychotic,Psychotic and mood disorder management,Ramomed,false,,C,QT Prolongation History,Diabetes
+MED-0390,Spirosone-4,Antihistamine,Allergic symptom relief,Spiromed,true,30,B,,Glaucoma
+MED-0391,Tritam-4,Corticosteroid,Anti-inflammatory and immunosuppression,Trimed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0392,Valvir-4,Antiepileptic,Seizure prophylaxis and control,Valmed,true,,D,Pregnancy,
+MED-0393,Zenopril-4,Antiviral,Viral infection treatment,Zenomed,true,50,B,,Chronic Kidney Disease
+MED-0394,Albapril-5,ACE Inhibitor,Blood pressure and heart failure control,Albamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0395,Berasartan-5,ARB,Blood pressure and renal protection,Beramed,false,,D,Pregnancy,Hyperkalemia
+MED-0396,Coraolol-5,Beta Blocker,Blood pressure and rate control,Coramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0397,Duradipine-5,Calcium Channel Blocker,Blood pressure and angina control,Duramed,false,,C,Severe Hypotension,
+MED-0398,Elvastatin-5,Statin,Lipid lowering and cardiovascular risk reduction,Elvamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0399,Fenacoxib-5,NSAID,Pain and inflammation relief,Fenamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0400,Galaprazole-5,Proton Pump Inhibitor,Gastric acid suppression,Galamed,false,,B,,Osteoporosis
+MED-0401,Hemaetine-5,SSRI,Depression and anxiety management,Hemamed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0402,Ivafloxacin-5,Fluoroquinolone,Bacterial infection treatment,Ivamed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0403,Jovacefa-5,Cephalosporin Antibiotic,Bacterial infection treatment,Jovamed,true,30,B,Cephalosporin Allergy,
+MED-0404,Kelamycin-5,Macrolide Antibiotic,Bacterial infection treatment,Kelamed,true,,B,QT Prolongation History,
+MED-0405,Lumagliptin-5,Sulfonylurea,Glycemic control in type 2 diabetes,Lumamed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0406,Miragliflozin-5,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Miramed,true,45,B,History of Pancreatitis,
+MED-0407,Novazepam-5,SGLT2 Inhibitor,Glycemic control and heart failure,Novamed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0408,Orlapine-5,Benzodiazepine,Anxiety and sleep management,Orlamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0409,Pavatadine-5,Antipsychotic,Psychotic and mood disorder management,Pavamed,false,,C,QT Prolongation History,Diabetes
+MED-0410,Quinsone-5,Antihistamine,Allergic symptom relief,Quinmed,true,30,B,,Glaucoma
+MED-0411,Rivatam-5,Corticosteroid,Anti-inflammatory and immunosuppression,Rivamed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0412,Solavir-5,Antiepileptic,Seizure prophylaxis and control,Solamed,true,,D,Pregnancy,
+MED-0413,Talapril-5,Antiviral,Viral infection treatment,Talamed,true,50,B,,Chronic Kidney Disease
+MED-0414,Urvapril-5,ACE Inhibitor,Blood pressure and heart failure control,Urvamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0415,Velasartan-5,ARB,Blood pressure and renal protection,Velamed,false,,D,Pregnancy,Hyperkalemia
+MED-0416,Weraolol-5,Beta Blocker,Blood pressure and rate control,Weramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0417,Xenadipine-5,Calcium Channel Blocker,Blood pressure and angina control,Xenamed,false,,C,Severe Hypotension,
+MED-0418,Yarastatin-5,Statin,Lipid lowering and cardiovascular risk reduction,Yaramed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0419,Zoracoxib-5,NSAID,Pain and inflammation relief,Zoramed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0420,Brioprazole-5,Proton Pump Inhibitor,Gastric acid suppression,Briomed,false,,B,,Osteoporosis
+MED-0421,Cetaetine-5,SSRI,Depression and anxiety management,Cetamed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0422,Dexofloxacin-5,Fluoroquinolone,Bacterial infection treatment,Dexomed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0423,Epicefa-5,Cephalosporin Antibiotic,Bacterial infection treatment,Epimed,true,30,B,Cephalosporin Allergy,
+MED-0424,Fluomycin-5,Macrolide Antibiotic,Bacterial infection treatment,Fluomed,true,,B,QT Prolongation History,
+MED-0425,Genogliptin-5,Sulfonylurea,Glycemic control in type 2 diabetes,Genomed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0426,Hylogliflozin-5,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Hylomed,true,45,B,History of Pancreatitis,
+MED-0427,Isozepam-5,SGLT2 Inhibitor,Glycemic control and heart failure,Isomed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0428,Ketopine-5,Benzodiazepine,Anxiety and sleep management,Ketomed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0429,Levotadine-5,Antipsychotic,Psychotic and mood disorder management,Levomed,false,,C,QT Prolongation History,Diabetes
+MED-0430,Monosone-5,Antihistamine,Allergic symptom relief,Monomed,true,30,B,,Glaucoma
+MED-0431,Noratam-5,Corticosteroid,Anti-inflammatory and immunosuppression,Noramed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0432,Oxyvir-5,Antiepileptic,Seizure prophylaxis and control,Oxymed,true,,D,Pregnancy,
+MED-0433,Pentopril-5,Antiviral,Viral infection treatment,Pentomed,true,50,B,,Chronic Kidney Disease
+MED-0434,Ramopril-5,ACE Inhibitor,Blood pressure and heart failure control,Ramomed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0435,Spirosartan-5,ARB,Blood pressure and renal protection,Spiromed,false,,D,Pregnancy,Hyperkalemia
+MED-0436,Triolol-5,Beta Blocker,Blood pressure and rate control,Trimed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0437,Valdipine-5,Calcium Channel Blocker,Blood pressure and angina control,Valmed,false,,C,Severe Hypotension,
+MED-0438,Zenostatin-5,Statin,Lipid lowering and cardiovascular risk reduction,Zenomed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0439,Albacoxib-6,NSAID,Pain and inflammation relief,Albamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0440,Beraprazole-6,Proton Pump Inhibitor,Gastric acid suppression,Beramed,false,,B,,Osteoporosis
+MED-0441,Coraetine-6,SSRI,Depression and anxiety management,Coramed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0442,Durafloxacin-6,Fluoroquinolone,Bacterial infection treatment,Duramed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0443,Elvacefa-6,Cephalosporin Antibiotic,Bacterial infection treatment,Elvamed,true,30,B,Cephalosporin Allergy,
+MED-0444,Fenamycin-6,Macrolide Antibiotic,Bacterial infection treatment,Fenamed,true,,B,QT Prolongation History,
+MED-0445,Galagliptin-6,Sulfonylurea,Glycemic control in type 2 diabetes,Galamed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0446,Hemagliflozin-6,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Hemamed,true,45,B,History of Pancreatitis,
+MED-0447,Ivazepam-6,SGLT2 Inhibitor,Glycemic control and heart failure,Ivamed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0448,Jovapine-6,Benzodiazepine,Anxiety and sleep management,Jovamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0449,Kelatadine-6,Antipsychotic,Psychotic and mood disorder management,Kelamed,false,,C,QT Prolongation History,Diabetes
+MED-0450,Lumasone-6,Antihistamine,Allergic symptom relief,Lumamed,true,30,B,,Glaucoma
+MED-0451,Miratam-6,Corticosteroid,Anti-inflammatory and immunosuppression,Miramed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0452,Novavir-6,Antiepileptic,Seizure prophylaxis and control,Novamed,true,,D,Pregnancy,
+MED-0453,Orlapril-6,Antiviral,Viral infection treatment,Orlamed,true,50,B,,Chronic Kidney Disease
+MED-0454,Pavapril-6,ACE Inhibitor,Blood pressure and heart failure control,Pavamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0455,Quinsartan-6,ARB,Blood pressure and renal protection,Quinmed,false,,D,Pregnancy,Hyperkalemia
+MED-0456,Rivaolol-6,Beta Blocker,Blood pressure and rate control,Rivamed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0457,Soladipine-6,Calcium Channel Blocker,Blood pressure and angina control,Solamed,false,,C,Severe Hypotension,
+MED-0458,Talastatin-6,Statin,Lipid lowering and cardiovascular risk reduction,Talamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0459,Urvacoxib-6,NSAID,Pain and inflammation relief,Urvamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0460,Velaprazole-6,Proton Pump Inhibitor,Gastric acid suppression,Velamed,false,,B,,Osteoporosis
+MED-0461,Weraetine-6,SSRI,Depression and anxiety management,Weramed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0462,Xenafloxacin-6,Fluoroquinolone,Bacterial infection treatment,Xenamed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0463,Yaracefa-6,Cephalosporin Antibiotic,Bacterial infection treatment,Yaramed,true,30,B,Cephalosporin Allergy,
+MED-0464,Zoramycin-6,Macrolide Antibiotic,Bacterial infection treatment,Zoramed,true,,B,QT Prolongation History,
+MED-0465,Briogliptin-6,Sulfonylurea,Glycemic control in type 2 diabetes,Briomed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0466,Cetagliflozin-6,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Cetamed,true,45,B,History of Pancreatitis,
+MED-0467,Dexozepam-6,SGLT2 Inhibitor,Glycemic control and heart failure,Dexomed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0468,Epipine-6,Benzodiazepine,Anxiety and sleep management,Epimed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0469,Fluotadine-6,Antipsychotic,Psychotic and mood disorder management,Fluomed,false,,C,QT Prolongation History,Diabetes
+MED-0470,Genosone-6,Antihistamine,Allergic symptom relief,Genomed,true,30,B,,Glaucoma
+MED-0471,Hylotam-6,Corticosteroid,Anti-inflammatory and immunosuppression,Hylomed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0472,Isovir-6,Antiepileptic,Seizure prophylaxis and control,Isomed,true,,D,Pregnancy,
+MED-0473,Ketopril-6,Antiviral,Viral infection treatment,Ketomed,true,50,B,,Chronic Kidney Disease
+MED-0474,Levopril-6,ACE Inhibitor,Blood pressure and heart failure control,Levomed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0475,Monosartan-6,ARB,Blood pressure and renal protection,Monomed,false,,D,Pregnancy,Hyperkalemia
+MED-0476,Noraolol-6,Beta Blocker,Blood pressure and rate control,Noramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0477,Oxydipine-6,Calcium Channel Blocker,Blood pressure and angina control,Oxymed,false,,C,Severe Hypotension,
+MED-0478,Pentostatin-6,Statin,Lipid lowering and cardiovascular risk reduction,Pentomed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0479,Ramocoxib-6,NSAID,Pain and inflammation relief,Ramomed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0480,Spiroprazole-6,Proton Pump Inhibitor,Gastric acid suppression,Spiromed,false,,B,,Osteoporosis
+MED-0481,Trietine-6,SSRI,Depression and anxiety management,Trimed,false,,C,Concurrent MAOI Use,Bleeding Disorder
+MED-0482,Valfloxacin-6,Fluoroquinolone,Bacterial infection treatment,Valmed,true,45,C,Myasthenia Gravis,Epilepsy
+MED-0483,Zenocefa-6,Cephalosporin Antibiotic,Bacterial infection treatment,Zenomed,true,30,B,Cephalosporin Allergy,
+MED-0484,Albamycin-7,Macrolide Antibiotic,Bacterial infection treatment,Albamed,true,,B,QT Prolongation History,
+MED-0485,Beragliptin-7,Sulfonylurea,Glycemic control in type 2 diabetes,Beramed,true,30,C,Diabetic Ketoacidosis,Chronic Kidney Disease
+MED-0486,Coragliflozin-7,DPP-4 Inhibitor,Glycemic control in type 2 diabetes,Coramed,true,45,B,History of Pancreatitis,
+MED-0487,Durazepam-7,SGLT2 Inhibitor,Glycemic control and heart failure,Duramed,true,25,C,Type 1 Diabetes,Recurrent UTI
+MED-0488,Elvapine-7,Benzodiazepine,Anxiety and sleep management,Elvamed,false,,D,Severe Respiratory Depression,Fall Risk
+MED-0489,Fenatadine-7,Antipsychotic,Psychotic and mood disorder management,Fenamed,false,,C,QT Prolongation History,Diabetes
+MED-0490,Galasone-7,Antihistamine,Allergic symptom relief,Galamed,true,30,B,,Glaucoma
+MED-0491,Hematam-7,Corticosteroid,Anti-inflammatory and immunosuppression,Hemamed,false,,C,Systemic Fungal Infection,Diabetes;Hypertension
+MED-0492,Ivavir-7,Antiepileptic,Seizure prophylaxis and control,Ivamed,true,,D,Pregnancy,
+MED-0493,Jovapril-7,Antiviral,Viral infection treatment,Jovamed,true,50,B,,Chronic Kidney Disease
+MED-0494,Kelapril-7,ACE Inhibitor,Blood pressure and heart failure control,Kelamed,true,30,D,History of Angioedema;Pregnancy,Hyperkalemia
+MED-0495,Lumasartan-7,ARB,Blood pressure and renal protection,Lumamed,false,,D,Pregnancy,Hyperkalemia
+MED-0496,Miraolol-7,Beta Blocker,Blood pressure and rate control,Miramed,false,,C,Severe Bradycardia;Asthma,COPD
+MED-0497,Novadipine-7,Calcium Channel Blocker,Blood pressure and angina control,Novamed,false,,C,Severe Hypotension,
+MED-0498,Orlastatin-7,Statin,Lipid lowering and cardiovascular risk reduction,Orlamed,true,30,X,Active Liver Disease;Pregnancy,
+MED-0499,Pavacoxib-7,NSAID,Pain and inflammation relief,Pavamed,true,30,D,Active Peptic Ulcer;Chronic Kidney Disease,Hypertension
+MED-0500,Quinprazole-7,Proton Pump Inhibitor,Gastric acid suppression,Quinmed,false,,B,,Osteoporosis
