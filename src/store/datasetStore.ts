@@ -51,12 +51,14 @@ interface DatasetState {
   resetToBundledDatasets: () => Promise<void>;
 }
 
+const BASE_URL = import.meta.env.BASE_URL || '/';
+
 const FILE_PATHS: Record<DatasetKey, string> = {
-  medicines: '/data/medicines.csv',
-  interactions: '/data/interactions.csv',
-  patients: '/data/patients.csv',
-  hiddenLabels: '/data/hidden_labels.csv',
-  nearMisses: '/data/near_misses.csv',
+  medicines: `${BASE_URL}data/medicines.csv`,
+  interactions: `${BASE_URL}data/interactions.csv`,
+  patients: `${BASE_URL}data/patients.csv`,
+  hiddenLabels: `${BASE_URL}data/hidden_labels.csv`,
+  nearMisses: `${BASE_URL}data/near_misses.csv`,
 };
 
 const DEFAULT_NAMES: Record<DatasetKey, string> = {
@@ -119,7 +121,7 @@ export const useDatasetStore = create<DatasetState>((set, get) => ({
     try {
       let manifestMock = false;
       try {
-        const manRes = await fetch('/data/manifest.json');
+        const manRes = await fetch(`${BASE_URL}data/manifest.json`);
         if (manRes.ok) {
           const man = (await manRes.json()) as { isMockData?: boolean };
           manifestMock = Boolean(man.isMockData);

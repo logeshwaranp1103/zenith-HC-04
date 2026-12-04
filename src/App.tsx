@@ -1,5 +1,5 @@
 import { Component, useEffect, type ErrorInfo, type ReactNode } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AlertCircle } from 'lucide-react';
 import { AppLayout } from '@/components/AppLayout';
 import { DashboardPage } from '@/pages/DashboardPage';
@@ -65,7 +65,7 @@ class AppErrorBoundary extends Component<{ children: ReactNode }, ErrorBoundaryS
                 type="button"
                 onClick={() => {
                   this.setState({ error: null });
-                  window.location.assign('/dashboard');
+                  window.location.hash = '#/dashboard';
                 }}
                 className="rounded-lg bg-medical-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-medical-700"
               >
@@ -89,7 +89,7 @@ export function App() {
 
   return (
     <AppErrorBoundary>
-      <BrowserRouter>
+      <HashRouter>
       {error && !initialized && (
         <div className="bg-red-50 border-b border-red-200 px-4 py-3 text-xs text-red-800 flex items-center justify-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
@@ -162,7 +162,7 @@ export function App() {
 
         <Route path="*" element={<DefaultRedirect />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
     </AppErrorBoundary>
   );
 }
